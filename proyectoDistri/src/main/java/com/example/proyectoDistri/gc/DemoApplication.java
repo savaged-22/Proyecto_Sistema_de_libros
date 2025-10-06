@@ -1,4 +1,4 @@
-package com.example.proyectoDistri;
+package com.example.proyectoDistri.gc;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
